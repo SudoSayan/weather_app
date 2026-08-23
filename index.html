@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Know Weather</title>
+    <link rel="stylesheet" href="output.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+  <body
+    class="min-h-screen bg-center bg-[url('cloud.png')] bg-cover bg-no-repeat md:bg-[url('image_darker.png')]"
+  >
+    <h1
+      class="text-4xl pl-[2rem] font-sans font-semibold text-blue-400 pt-[1rem]"
+    >
+      <i class="fa-brands fa-envira text-green-400"></i>
+      Know<span class="text-white font-mono">eather</span>
+    </h1>
+    <!-- <div
+      class="h-full w-full absolute bg-black/30 inset-0 z-10 pointer-events-none"
+    ></div> -->
+    <div
+      class="content z-50 w-full mt-[5rem] flex justify-center items-center justify-items-center gap-[1rem] p-[1rem]"
+    >
+      <input
+        type="text"
+        placeholder="Enter The Name of Your City"
+        class="h-10 rounded border border-white/10 bg-white w-[15rem] px-[1rem] md:w-[23rem] input_text font-semibold font-sans"
+      />
+      <button
+        class="botton z-30 bg-blue-700 h-10 w-[5rem] rounded transition delay-300 hover:scale-105 md:w-[7rem]"
+      >
+        <i class="fa-solid fa-magnifying-glass"></i>
+        search
+      </button>
+    </div>
+    <div
+      class="data hidden h-full w-full flex justify-center items-center justify-items-center mt-[2rem]"
+    >
+      <section
+        class="font-mono h-[13rem] w-[22rem] bg-white text-black/60 rounded-xl md:w-[32rem] md:h-[18rem] shadow-xl/30 p-[1rem] flex justify-items-center items-center gap-[2rem]"
+      >
+        <img
+          src="sun_image.jpeg"
+          alt=""
+          class="h-[5rem] w-[7rem] md:h-[7rem] md:w-[9rem] relative"
+        />
+        <div class="font-semibold md:text-2xl relative">
+          <h1 class="flex gap-2 mt-2">
+            Date:
+            <p class="date">sayan</p>
+          </h1>
+          <h1 class="flex gap-2 mt-2">
+            Time:
+            <p class="time">sayan</p>
+          </h1>
+          <h1 class="flex gap-2 mt-2">
+            Temparature:
+            <p class="temparature">sayan</p>
+          </h1>
+          <h1 class="flex gap-2 mt-2">
+            Humidity:
+            <p class="humidity">sayan</p>
+          </h1>
+          <h1 class="flex gap-2 mt-2">
+            Wind Spreed:
+            <p class="wind">sayan</p>
+          </h1>
+          <h1 class="flex gap-2 mt-2">
+            Rain:
+            <p class="rain">sayan</p>
+          </h1>
+        </div>
+      </section>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
