@@ -222,11 +222,14 @@
   .h-10 {
     height: calc(var(--spacing) * 10);
   }
+  .h-\[4rem\] {
+    height: 4rem;
+  }
   .h-\[5rem\] {
     height: 5rem;
   }
-  .h-\[13rem\] {
-    height: 13rem;
+  .h-\[15rem\] {
+    height: 15rem;
   }
   .h-full {
     height: 100%;
@@ -237,6 +240,9 @@
   .w-\[5rem\] {
     width: 5rem;
   }
+  .w-\[6rem\] {
+    width: 6rem;
+  }
   .w-\[7rem\] {
     width: 7rem;
   }
@@ -245,6 +251,9 @@
   }
   .w-\[22rem\] {
     width: 22rem;
+  }
+  .w-\[23rem\] {
+    width: 23rem;
   }
   .w-full {
     width: 100%;
@@ -304,9 +313,6 @@
   .bg-blue-700 {
     background-color: var(--color-blue-700);
   }
-  .bg-green-400 {
-    background-color: var(--color-green-400);
-  }
   .bg-white {
     background-color: var(--color-white);
   }
@@ -331,8 +337,8 @@
   .pt-\[1rem\] {
     padding-top: 1rem;
   }
-  .pt-\[2rem\] {
-    padding-top: 2rem;
+  .pl-\[1rem\] {
+    padding-left: 1rem;
   }
   .pl-\[2rem\] {
     padding-left: 2rem;
@@ -358,18 +364,6 @@
   .text-black {
     color: var(--color-black);
   }
-  .text-black\/20 {
-    color: color-mix(in srgb, #000 20%, transparent);
-    @supports (color: color-mix(in lab, red, red)) {
-      color: color-mix(in oklab, var(--color-black) 20%, transparent);
-    }
-  }
-  .text-black\/50 {
-    color: color-mix(in srgb, #000 50%, transparent);
-    @supports (color: color-mix(in lab, red, red)) {
-      color: color-mix(in oklab, var(--color-black) 50%, transparent);
-    }
-  }
   .text-black\/60 {
     color: color-mix(in srgb, #000 60%, transparent);
     @supports (color: color-mix(in lab, red, red)) {
@@ -379,26 +373,11 @@
   .text-blue-400 {
     color: var(--color-blue-400);
   }
-  .text-green-300 {
-    color: var(--color-green-300);
-  }
   .text-green-400 {
     color: var(--color-green-400);
   }
-  .text-green-500 {
-    color: var(--color-green-500);
-  }
-  .text-green-700 {
-    color: var(--color-green-700);
-  }
   .text-white {
     color: var(--color-white);
-  }
-  .text-white\/50 {
-    color: color-mix(in srgb, #fff 50%, transparent);
-    @supports (color: color-mix(in lab, red, red)) {
-      color: color-mix(in oklab, var(--color-white) 50%, transparent);
-    }
   }
   .underline {
     text-decoration-line: underline;
@@ -459,14 +438,14 @@
       width: 23rem;
     }
   }
-  .md\:w-\[30rem\] {
-    @media (width >= 48rem) {
-      width: 30rem;
-    }
-  }
   .md\:w-\[32rem\] {
     @media (width >= 48rem) {
       width: 32rem;
+    }
+  }
+  .md\:gap-\[2rem\] {
+    @media (width >= 48rem) {
+      gap: 2rem;
     }
   }
   .md\:bg-\[url\(\'image_darker\.png\'\)\] {
@@ -474,10 +453,21 @@
       background-image: url('image_darker.png');
     }
   }
+  .md\:pl-\[2rem\] {
+    @media (width >= 48rem) {
+      padding-left: 2rem;
+    }
+  }
   .md\:text-2xl {
     @media (width >= 48rem) {
       font-size: var(--text-2xl);
       line-height: var(--tw-leading, var(--text-2xl--line-height));
+    }
+  }
+  .md\:text-4xl {
+    @media (width >= 48rem) {
+      font-size: var(--text-4xl);
+      line-height: var(--tw-leading, var(--text-4xl--line-height));
     }
   }
 }
