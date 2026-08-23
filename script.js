@@ -66,9 +66,9 @@ async function weather() {
 }
 
 const output = () => {
-  humidity.innerText = `${hu} %`;
-  temparature.innerText = `${tem} °C`;
-  wind.innerText = `${wi} km/h`;
+  humidity.innerText = `${hu}%`;
+  temparature.innerText = `${tem}°C`;
+  wind.innerText = `${wi}km/h`;
   today.innerText = `${day}/${month}/${year}`;
   time.innerText = `${hour}:${min}`;
   data.style.display = "block";
@@ -82,5 +82,5 @@ async function rain() {
   let rain_per = result_2.hourly.precipitation_probability;
   console.log(rain_per);
   let last = Object.values(rain_per).at(-1);
-  rain_data.innerText = `${last} %`;
+  rain_data.innerText = `${last}%`;
 }
